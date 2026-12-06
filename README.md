@@ -8,12 +8,18 @@ Website portofolio pribadi untuk Project Pemrograman Web 1.
 - JavaScript
 - Bootstrap 5.3.3
 - Bootstrap Icons
+- AOS 2.3.4 (animasi scroll)
 
 ## Cara menjalankan
 1. Ekstrak file ZIP.
 2. Buka folder `portfolio_muhsin_zaky` di Visual Studio Code.
 3. Jalankan `index.html` menggunakan ekstensi Live Server, atau buka langsung di browser.
 4. Koneksi internet diperlukan untuk memuat Bootstrap, Bootstrap Icons, dan Google Fonts dari CDN.
+
+## Fitur interaktif tambahan
+- **AOS Scroll Animation:** judul bagian dan kartu kemampuan/proyek muncul saat digulir.
+- **Typing Animation:** teks profesi/minat pada bagian Home berganti otomatis.
+- **Detail Proyek:** klik kartu proyek atau fokuskan lalu tekan Enter/Spasi untuk membuka deskripsi dan teknologi/materi.
 
 ## Personalisasi sebelum dikumpulkan
 1. Ganti foto placeholder dengan foto pribadi. Simpan foto sebagai `profile.jpg` di folder `assets`.
