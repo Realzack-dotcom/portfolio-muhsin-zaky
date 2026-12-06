@@ -15,6 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="90" tabindex="0">
@@ -50,6 +51,7 @@
             <div class="availability"><span class="pulse-dot"></span> Mahasiswa Sistem Informasi</div>
             <p class="eyebrow mt-4 mb-2">HALO, SELAMAT DATANG DI PORTOFOLIO SAYA</p>
             <h1 class="hero-title">Saya <span class="gradient-text">Muhsin Zaky</span><br>Ramadhan<span class="gradient-text">.</span></h1>
+            <p class="hero-role-line">Saya seorang <span id="typingText" class="gradient-text" aria-live="polite">Mahasiswa Sistem Informasi</span><span class="typing-caret" aria-hidden="true">|</span></p>
             <p class="hero-lead mt-4">Saya tertarik pada teknologi, pengembangan website, dan sistem informasi. Saya senang mempelajari hal baru serta mengubah ide menjadi solusi digital.</p>
             <div class="d-flex flex-wrap gap-3 mt-4">
               <a href="#projects" class="btn btn-gradient btn-lg">Lihat Proyek <i class="bi bi-arrow-right ms-2"></i></a>
@@ -82,7 +84,7 @@
     <!-- About -->
     <section id="about" class="section-padding section-dark">
       <div class="container">
-        <div class="section-heading text-center">
+        <div class="section-heading text-center" data-aos="fade-up">
           <span class="eyebrow">KENALI SAYA</span>
           <h2>Tentang <span class="gradient-text">Saya</span></h2>
           <p>Berkenalan lebih dekat dengan latar belakang dan minat saya.</p>
@@ -103,7 +105,7 @@
               <div class="col-sm-6"><div class="info-tile"><i class="bi bi-mortarboard"></i><div><small>Status</small><strong>Mahasiswa</strong></div></div></div>
               <div class="col-sm-6"><div class="info-tile"><i class="bi bi-journal-code"></i><div><small>Bidang</small><strong>Sistem Informasi</strong></div></div></div>
               <div class="col-sm-6"><div class="info-tile"><i class="bi bi-geo-alt"></i><div><small>Domisili</small><strong>Indonesia</strong></div></div></div>
-              <div class="col-sm-6"><div class="info-tile"><i class="bi bi-envelope"></i><div><small>Email</small><strong>realzack5@gmail.com</strong></div></div></div>
+              <div class="col-sm-6"><div class="info-tile"><i class="bi bi-envelope"></i><div><small>Email</small><strong>reallzack5@gmail.com</strong></div></div></div>
             </div>
             <a href="#contact" class="text-link mt-4 d-inline-flex">Mari terhubung <i class="bi bi-arrow-up-right ms-2"></i></a>
           </div>
@@ -114,18 +116,18 @@
     <!-- Skills -->
     <section id="skills" class="section-padding">
       <div class="container">
-        <div class="section-heading text-center">
+        <div class="section-heading text-center" data-aos="fade-up">
           <span class="eyebrow">KEMAMPUAN SAYA</span>
           <h2>Skills & <span class="gradient-text">Tools</span></h2>
           <p>Teknologi dan kemampuan yang sedang saya pelajari dan kembangkan.</p>
         </div>
         <div class="row g-4 mt-2">
-          <div class="col-md-6 col-lg-4"><div class="skill-card h-100"><div class="skill-icon purple"><i class="bi bi-window"></i></div><h5>Web Development</h5><p>Dasar pembuatan halaman web dengan struktur dan tampilan yang terorganisir.</p><div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span></div></div></div>
-          <div class="col-md-6 col-lg-4"><div class="skill-card h-100"><div class="skill-icon pink"><i class="bi bi-database"></i></div><h5>Database</h5><p>Mempelajari perancangan basis data, pengolahan data, dan query.</p><div class="skill-tags"><span>MySQL</span><span>SQLite</span><span>SQL</span></div></div></div>
-          <div class="col-md-6 col-lg-4"><div class="skill-card h-100"><div class="skill-icon blue"><i class="bi bi-braces"></i></div><h5>Programming</h5><p>Mengembangkan logika pemrograman melalui latihan dan proyek perkuliahan.</p><div class="skill-tags"><span>PHP</span><span>Java</span><span>Dart</span></div></div></div>
-          <div class="col-md-6 col-lg-4"><div class="skill-card h-100"><div class="skill-icon orange"><i class="bi bi-phone"></i></div><h5>Mobile Development</h5><p>Mengenal pembuatan aplikasi mobile dan integrasi penyimpanan lokal.</p><div class="skill-tags"><span>Flutter</span><span>Android</span><span> sqflite</span></div></div></div>
-          <div class="col-md-6 col-lg-4"><div class="skill-card h-100"><div class="skill-icon green"><i class="bi bi-diagram-3"></i></div><h5>System Analysis</h5><p>Memahami proses bisnis, pemodelan sistem, dan dokumentasi kebutuhan.</p><div class="skill-tags"><span>ERD</span><span>BPMN</span><span>UML</span></div></div></div>
-          <div class="col-md-6 col-lg-4"><div class="skill-card h-100"><div class="skill-icon cyan"><i class="bi bi-tools"></i></div><h5>Tools</h5><p>Memanfaatkan perangkat bantu untuk menulis kode dan mengelola proyek.</p><div class="skill-tags"><span>VS Code</span><span>GitHub</span><span>Figma</span></div></div></div>
+          <div class="col-md-6 col-lg-4"><div class="skill-card h-100" data-aos="fade-up"><div class="skill-icon purple"><i class="bi bi-window"></i></div><h5>Web Development</h5><p>Dasar pembuatan halaman web dengan struktur dan tampilan yang terorganisir.</p><div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span></div></div></div>
+          <div class="col-md-6 col-lg-4"><div class="skill-card h-100" data-aos="fade-up"><div class="skill-icon pink"><i class="bi bi-database"></i></div><h5>Database</h5><p>Mempelajari perancangan basis data, pengolahan data, dan query.</p><div class="skill-tags"><span>MySQL</span><span>SQLite</span><span>SQL</span></div></div></div>
+          <div class="col-md-6 col-lg-4"><div class="skill-card h-100" data-aos="fade-up"><div class="skill-icon blue"><i class="bi bi-braces"></i></div><h5>Programming</h5><p>Mengembangkan logika pemrograman melalui latihan dan proyek perkuliahan.</p><div class="skill-tags"><span>PHP</span><span>Java</span><span>Dart</span></div></div></div>
+          <div class="col-md-6 col-lg-4"><div class="skill-card h-100" data-aos="fade-up"><div class="skill-icon orange"><i class="bi bi-phone"></i></div><h5>Mobile Development</h5><p>Mengenal pembuatan aplikasi mobile dan integrasi penyimpanan lokal.</p><div class="skill-tags"><span>Flutter</span><span>Android</span><span> sqflite</span></div></div></div>
+          <div class="col-md-6 col-lg-4"><div class="skill-card h-100" data-aos="fade-up"><div class="skill-icon green"><i class="bi bi-diagram-3"></i></div><h5>System Analysis</h5><p>Memahami proses bisnis, pemodelan sistem, dan dokumentasi kebutuhan.</p><div class="skill-tags"><span>ERD</span><span>BPMN</span><span>UML</span></div></div></div>
+          <div class="col-md-6 col-lg-4"><div class="skill-card h-100" data-aos="fade-up"><div class="skill-icon cyan"><i class="bi bi-tools"></i></div><h5>Tools</h5><p>Memanfaatkan perangkat bantu untuk menulis kode dan mengelola proyek.</p><div class="skill-tags"><span>VS Code</span><span>GitHub</span><span>Figma</span></div></div></div>
         </div>
         <p class="skill-disclaimer text-center mt-4"><i class="bi bi-info-circle me-1"></i> Daftar kemampuan menggambarkan teknologi yang pernah dipelajari; tingkat penguasaan terus dikembangkan.</p>
       </div>
@@ -134,27 +136,37 @@
     <!-- Projects -->
     <section id="projects" class="section-padding section-dark">
       <div class="container">
-        <div class="section-heading text-center">
+        <div class="section-heading text-center" data-aos="fade-up">
           <span class="eyebrow">HASIL PEMBELAJARAN</span>
           <h2>Proyek <span class="gradient-text">Pilihan</span></h2>
           <p>Beberapa contoh proyek dan tugas perkuliahan yang pernah saya kerjakan atau kembangkan.</p>
         </div>
         <div class="row g-4 mt-2">
-          <div class="col-md-6 col-lg-4"><article class="project-card h-100"><div class="project-art art-one"><i class="bi bi-cash-coin"></i><span>01 / MOBILE APP</span></div><div class="project-content"><div class="project-meta">Flutter · SQLite</div><h5>Aplikasi Donasi Sederhana</h5><p>Konsep aplikasi donasi dengan fitur login, pencatatan donasi, riwayat transaksi, dan dashboard total donasi.</p><div class="project-footer"><span class="project-type">Proyek perkuliahan</span><a href="#contact" aria-label="Tanyakan proyek aplikasi donasi"><i class="bi bi-arrow-up-right"></i></a></div></div></article></div>
-          <div class="col-md-6 col-lg-4"><article class="project-card h-100"><div class="project-art art-two"><i class="bi bi-shield-lock"></i><span>02 / CYBERSECURITY</span></div><div class="project-content"><div class="project-meta">Edukasi · Keamanan Data</div><h5>Edukasi Keamanan Data Pribadi</h5><p>Materi edukasi tentang perlindungan data pribadi dan pencegahan cybercrime bagi pelajar.</p><div class="project-footer"><span class="project-type">Proyek PkM</span><a href="#contact" aria-label="Tanyakan proyek edukasi keamanan data"><i class="bi bi-arrow-up-right"></i></a></div></div></article></div>
-          <div class="col-md-6 col-lg-4"><article class="project-card h-100"><div class="project-art art-three"><i class="bi bi-diagram-3"></i><span>03 / ERP</span></div><div class="project-content"><div class="project-meta">Analisis Sistem · Proses Bisnis</div><h5>Analisis Integrasi ERP</h5><p>Pembelajaran mengenai integrasi proses bisnis dan hubungan antarmodul dalam sistem ERP.</p><div class="project-footer"><span class="project-type">Tugas kuliah</span><a href="#contact" aria-label="Tanyakan proyek ERP"><i class="bi bi-arrow-up-right"></i></a></div></div></article></div>
-          <div class="col-md-6 col-lg-4"><article class="project-card h-100"><div class="project-art art-four"><i class="bi bi-database-check"></i><span>04 / DATABASE</span></div><div class="project-content"><div class="project-meta">SQL · Data Warehouse</div><h5>Business Intelligence & Data Warehouse</h5><p>Studi konsep OLTP, OLAP, data warehouse, serta pengolahan data untuk mendukung keputusan.</p><div class="project-footer"><span class="project-type">Tugas kuliah</span><a href="#contact" aria-label="Tanyakan proyek business intelligence"><i class="bi bi-arrow-up-right"></i></a></div></div></article></div>
-          <div class="col-md-6 col-lg-4"><article class="project-card h-100"><div class="project-art art-five"><i class="bi bi-patch-check"></i><span>05 / IT AUDIT</span></div><div class="project-content"><div class="project-meta">Audit · Keamanan Sistem</div><h5>Makalah Audit Keamanan Sistem</h5><p>Analisis risiko keamanan sistem informasi, kontrol akses, dan rekomendasi perbaikan.</p><div class="project-footer"><span class="project-type">Tugas kuliah</span><a href="#contact" aria-label="Tanyakan proyek audit sistem"><i class="bi bi-arrow-up-right"></i></a></div></div></article></div>
-          <div class="col-md-6 col-lg-4"><article class="project-card h-100"><div class="project-art art-six"><i class="bi bi-diagram-2"></i><span>06 / SYSTEM DESIGN</span></div><div class="project-content"><div class="project-meta">ERD · BPMN · Analisis</div><h5>Perancangan Model Sistem</h5><p>Latihan memodelkan kebutuhan sistem menggunakan ERD dan BPMN sebagai dokumentasi rancangan.</p><div class="project-footer"><span class="project-type">Tugas kuliah</span><a href="#contact" aria-label="Tanyakan proyek perancangan sistem"><i class="bi bi-arrow-up-right"></i></a></div></div></article></div>
+          <div class="col-md-6 col-lg-4"><article class="project-card h-100 project-clickable" data-aos="fade-up" tabindex="0" role="button" aria-label="Lihat detail proyek" data-project-index="0"><div class="project-art art-one"><i class="bi bi-cash-coin"></i><span>01 / MOBILE APP</span></div><div class="project-content"><div class="project-meta">Flutter · SQLite</div><h5>Aplikasi Donasi Sederhana</h5><p>Konsep aplikasi donasi dengan fitur login, pencatatan donasi, riwayat transaksi, dan dashboard total donasi.</p><div class="project-footer"><span class="project-type">Proyek perkuliahan</span><a href="#contact" aria-label="Tanyakan proyek aplikasi donasi"><i class="bi bi-arrow-up-right"></i></a></div></div></article></div>
+          <div class="col-md-6 col-lg-4"><article class="project-card h-100 project-clickable" data-aos="fade-up" tabindex="0" role="button" aria-label="Lihat detail proyek" data-project-index="1"><div class="project-art art-two"><i class="bi bi-shield-lock"></i><span>02 / CYBERSECURITY</span></div><div class="project-content"><div class="project-meta">Edukasi · Keamanan Data</div><h5>Edukasi Keamanan Data Pribadi</h5><p>Materi edukasi tentang perlindungan data pribadi dan pencegahan cybercrime bagi pelajar.</p><div class="project-footer"><span class="project-type">Proyek PkM</span><a href="#contact" aria-label="Tanyakan proyek edukasi keamanan data"><i class="bi bi-arrow-up-right"></i></a></div></div></article></div>
+          <div class="col-md-6 col-lg-4"><article class="project-card h-100 project-clickable" data-aos="fade-up" tabindex="0" role="button" aria-label="Lihat detail proyek" data-project-index="2"><div class="project-art art-three"><i class="bi bi-diagram-3"></i><span>03 / ERP</span></div><div class="project-content"><div class="project-meta">Analisis Sistem · Proses Bisnis</div><h5>Analisis Integrasi ERP</h5><p>Pembelajaran mengenai integrasi proses bisnis dan hubungan antarmodul dalam sistem ERP.</p><div class="project-footer"><span class="project-type">Tugas kuliah</span><a href="#contact" aria-label="Tanyakan proyek ERP"><i class="bi bi-arrow-up-right"></i></a></div></div></article></div>
+          <div class="col-md-6 col-lg-4"><article class="project-card h-100 project-clickable" data-aos="fade-up" tabindex="0" role="button" aria-label="Lihat detail proyek" data-project-index="3"><div class="project-art art-four"><i class="bi bi-database-check"></i><span>04 / DATABASE</span></div><div class="project-content"><div class="project-meta">SQL · Data Warehouse</div><h5>Business Intelligence & Data Warehouse</h5><p>Studi konsep OLTP, OLAP, data warehouse, serta pengolahan data untuk mendukung keputusan.</p><div class="project-footer"><span class="project-type">Tugas kuliah</span><a href="#contact" aria-label="Tanyakan proyek business intelligence"><i class="bi bi-arrow-up-right"></i></a></div></div></article></div>
+          <div class="col-md-6 col-lg-4"><article class="project-card h-100 project-clickable" data-aos="fade-up" tabindex="0" role="button" aria-label="Lihat detail proyek" data-project-index="4"><div class="project-art art-five"><i class="bi bi-patch-check"></i><span>05 / IT AUDIT</span></div><div class="project-content"><div class="project-meta">Audit · Keamanan Sistem</div><h5>Makalah Audit Keamanan Sistem</h5><p>Analisis risiko keamanan sistem informasi, kontrol akses, dan rekomendasi perbaikan.</p><div class="project-footer"><span class="project-type">Tugas kuliah</span><a href="#contact" aria-label="Tanyakan proyek audit sistem"><i class="bi bi-arrow-up-right"></i></a></div></div></article></div>
+          <div class="col-md-6 col-lg-4"><article class="project-card h-100 project-clickable" data-aos="fade-up" tabindex="0" role="button" aria-label="Lihat detail proyek" data-project-index="5"><div class="project-art art-six"><i class="bi bi-diagram-2"></i><span>06 / SYSTEM DESIGN</span></div><div class="project-content"><div class="project-meta">ERD · BPMN · Analisis</div><h5>Perancangan Model Sistem</h5><p>Latihan memodelkan kebutuhan sistem menggunakan ERD dan BPMN sebagai dokumentasi rancangan.</p><div class="project-footer"><span class="project-type">Tugas kuliah</span><a href="#contact" aria-label="Tanyakan proyek perancangan sistem"><i class="bi bi-arrow-up-right"></i></a></div></div></article></div>
         </div>
         <p class="project-note mt-4 text-center"><i class="bi bi-pencil-square me-1"></i> Deskripsi proyek dapat disesuaikan dengan hasil akhir dan dokumentasi yang benar-benar dimiliki.</p>
       </div>
     </section>
 
+
+    <!-- Project Detail Modal -->
+    <div class="modal fade project-modal" id="projectModal" tabindex="-1" aria-labelledby="projectModalTitle" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content">
+        <div class="modal-header"><div><span class="eyebrow">DETAIL PROYEK</span><h3 class="modal-title mt-2" id="projectModalTitle">Nama Proyek</h3></div><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Tutup"></button></div>
+        <div class="modal-body"><p class="project-modal-category" id="projectModalCategory"></p><p id="projectModalDescription" class="body-copy"></p><div class="project-modal-meta"><span class="project-type" id="projectModalType"></span></div><h6 class="mt-4 mb-2">Teknologi / Materi</h6><div class="skill-tags" id="projectModalTools"></div></div>
+        <div class="modal-footer"><button type="button" class="btn btn-gradient px-4" data-bs-dismiss="modal">Tutup</button></div>
+      </div></div>
+    </div>
+
     <!-- Contact -->
     <section id="contact" class="section-padding">
       <div class="container">
-        <div class="section-heading text-center">
+        <div class="section-heading text-center" data-aos="fade-up">
           <span class="eyebrow">HUBUNGI SAYA</span>
           <h2>Mari <span class="gradient-text">Terhubung</span></h2>
           <p>Punya pertanyaan, ide, atau ingin berdiskusi? Silakan kirim pesan.</p>
@@ -163,7 +175,7 @@
           <div class="col-lg-5">
             <h3 class="contact-title">Punya ide menarik?</h3>
             <p class="body-copy">Saya terbuka untuk berdiskusi, bertukar pengalaman, dan belajar bersama seputar teknologi dan pengembangan sistem.</p>
-            <div class="contact-item"><span><i class="bi bi-envelope"></i></span><div><small>Email</small><a href="mailto:emailkamu@example.com">realzack05@gmail.com</a></div></div>
+            <div class="contact-item"><span><i class="bi bi-envelope"></i></span><div><small>Email</small><a href="mailto:emailkamu@example.com">reallzack5@gmail.com</a></div></div>
             <div class="contact-item"><span><i class="bi bi-github"></i></span><div><small>GitHub</small><a href="https://github.com/" target="_blank" rel="noopener">github.com/Realzack</a></div></div>
             <div class="contact-item"><span><i class="bi bi-instagram"></i></span><div><small>Instagram</small><a href="https://instagram.com/" target="_blank" rel="noopener">@realzacck</a></div></div>
           </div>
@@ -188,7 +200,7 @@
     <div class="container">
       <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
         <a class="navbar-brand fw-bold" href="#home"><span class="brand-mark">MZ</span> Muhsin<span class="brand-dot">.</span></a>
-        <p class="mb-0 footer-copy">© <span id="currentYear"></span> Muhsin Zaky Ramadhan. Dibuat dengan <i class="bi bi-heart-fill"></i> dan semangat belajar.</p>
+        <p class="mb-0 footer-copy">© <span id="currentYear"></span> Muhsin Zaky Ramadhan.</p>
         <a href="#home" class="back-top" aria-label="Kembali ke atas"><i class="bi bi-arrow-up"></i></a>
       </div>
     </div>
@@ -196,6 +208,7 @@
 
   <!-- Bootstrap 5 JavaScript Bundle -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
