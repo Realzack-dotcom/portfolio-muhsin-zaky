@@ -170,3 +170,23 @@ a { text-decoration: none; }
   .contact-form { padding: 21px; }
   .footer-copy { line-height: 1.6; }
 }
+
+
+/* ===== Upgrade: Typing Animation, AOS, Project Detail ===== */
+.hero-role-line { margin-top: 1.1rem; color: var(--muted); font-size: clamp(1rem, 2vw, 1.2rem); font-weight: 600; min-height: 1.8em; }
+.typing-caret { display: inline-block; margin-left: 3px; color: #e879f9; animation: caretBlink .75s step-end infinite; }
+@keyframes caretBlink { 50% { opacity: 0; } }
+.project-clickable { cursor: pointer; outline: none; }
+.project-clickable:focus-visible { outline: 2px solid #d946ef; outline-offset: 5px; }
+.project-clickable .project-footer a { pointer-events: none; }
+.project-clickable::after { content: "Klik untuk detail"; display: block; margin: 0 22px 18px; color: #d9a4f5; font-size: .76rem; font-weight: 700; letter-spacing: .2px; }
+.project-modal .modal-content { color: var(--text); background: #17172f; border: 1px solid rgba(255,255,255,.14); border-radius: 22px; box-shadow: 0 25px 80px rgba(0,0,0,.45); }
+.project-modal .modal-header, .project-modal .modal-footer { border-color: rgba(255,255,255,.1); padding: 22px 26px; }
+.project-modal .modal-body { padding: 24px 26px 28px; }
+.project-modal .modal-title { font-family: 'Space Grotesk', sans-serif; font-weight: 700; }
+.project-modal-category { color: #d8a2f4; font-weight: 700; font-size: .9rem; }
+.project-modal h6 { color: #fff; font-weight: 700; }
+.project-modal .btn-close { filter: invert(1) grayscale(100%) brightness(200%); }
+.project-modal .skill-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.project-modal .skill-tags span { background: rgba(217,70,239,.13); border: 1px solid rgba(217,70,239,.2); color: #e9c4fa; padding: 7px 11px; border-radius: 8px; font-size: .78rem; }
+@media (prefers-reduced-motion: reduce) { .typing-caret { animation: none; } html { scroll-behavior: auto; } }
